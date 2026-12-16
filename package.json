@@ -25,6 +25,7 @@
     "onStartupFinished"
   ],
   "scripts": {
+    "prepare": "husky",
     "vscode:prepublish": "pnpm run compile",
     "compile": "tsc -p tsconfig.json",
     "watch": "tsc -p tsconfig.json -w",
@@ -35,9 +36,12 @@
     "package": "vsce package --no-dependencies --allow-missing-repository"
   },
   "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@types/node": "^26.6.12",
     "@types/vscode": "~1.85.0",
     "@vscode/vsce": "^4.1.1",
+    "husky": "^9.1.7",
     "typescript": "^7.0.2"
   },
   "packageManager": "pnpm@11.17.0"

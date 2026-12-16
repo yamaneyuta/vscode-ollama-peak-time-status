@@ -9,4 +9,6 @@ tsconfig.json
 tsconfig.test.json
 pnpm-lock.yaml
 pnpm-workspace.yaml
+.husky/**
+commitlint.config.mjs
 *.vsix
