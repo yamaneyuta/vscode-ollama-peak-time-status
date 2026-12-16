@@ -45,15 +45,13 @@ Ollama Cloud の DeepSeek モデル（DeepSeek-V4.1-Flash / DeepSeek-V4-Pro）�
 
 ## インストール
 
-### VSIX ファイルからインストール
+### スクリプトからインストール
 
 ```sh
-pnpm install
-pnpm run package
-code --install-extension ollama-peak-time-status-0.1.0.vsix
+bash scripts/install.sh
 ```
 
-VS Code の拡張機能ビューから「VSIX からのインストール...」で作成した `.vsix` を選んでもインストールできます。
+このスクリプトは依存関係のインストール、VSIX の作成、`code --install-extension` によるインストールをまとめて実行します。
 
 ## 開発
 

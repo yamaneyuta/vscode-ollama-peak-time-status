@@ -2,6 +2,7 @@
 .gitignore
 .github/**
 src/**
+scripts/**
 test/**
 out-test/**
 node_modules/**
